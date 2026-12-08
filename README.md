@@ -1,3 +1,13 @@
+> [!IMPORTANT]
+> **This repository is archived and no longer maintained.**
+>
+> hdforce is published on [PyPI](https://pypi.org/project/hdforce/). Install it with `pip install hdforce`.
+>
+> - **Documentation:** [https://connect.hawkindynamics.com/python](https://connect.hawkindynamics.com/python)
+> - **Bugs and support:** [techsupport@hawkindynamics.com](mailto:techsupport@hawkindynamics.com) or the [Hawkin support page](https://www.hawkindynamics.com/support)
+>
+> The code below reflects the last state of this repository and may be out of date.
+
 # HDFORCE v1.1.3 <img src="docs/img/hdlogo_sm.png" align="right" alt="" width="120" />
 
 
